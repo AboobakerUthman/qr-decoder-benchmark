@@ -3,6 +3,7 @@
 <script src="/node_modules/qrcode-generator/qrcode.js"></script>
 <script src="/node_modules/jsqr/dist/jsQR.js"></script>
 <script src="/node_modules/@zxing/library/umd/index.min.js"></script>
+<script src="/node_modules/html5-qrcode/html5-qrcode.min.js"></script>
 <script src="/qr-read.js"></script>
 <script type="module">
 // paulmillr/qr: decodeQR throws when it finds nothing, and returns one text at most.
@@ -67,6 +68,20 @@ function zx(c) {
   } catch (e) { return []; }
 }
 function jq(c) { var x = c.getContext("2d", { willReadFrequently: true }), im = x.getImageData(0, 0, c.width, c.height), r = jsQR(im.data, im.width, im.height, { inversionAttempts: "attemptBoth" }); return r ? [r.data] : []; }
+// html5-qrcode: scanFile() takes a File, so the canvas goes in as a lossless PNG.
+// Default config uses the browser's BarcodeDetector when it exists; "own engine" turns that off,
+// which is what users of Safari and Firefox get.
+var h5 = {};
+function h5reader(useBD) {
+  var id = "h5-" + useBD;
+  if (!h5[id]) { var d = document.createElement("div"); d.id = id; d.style.cssText = "position:absolute;left:-9999px;width:600px"; document.body.appendChild(d);
+    h5[id] = new Html5Qrcode(id, { formatsToSupport: [Html5QrcodeSupportedFormats.QR_CODE], useBarCodeDetectorIfSupported: useBD, verbose: false }); }
+  return h5[id];
+}
+async function h5scan(c, useBD) {
+  var blob = await new Promise(ok => c.toBlob(ok, "image/png")), file = new File([blob], "q.png", { type: "image/png" });
+  try { var r = await h5reader(useBD).scanFile(file, false); return [r]; } catch (e) { return []; }
+}
 async function bd(c) { if (!("BarcodeDetector" in window)) return null; try { return (await new BarcodeDetector({ formats: ["qr_code"] }).detect(c)).map(b => b.rawValue); } catch (e) { return null; } }
 window.bench = async function () {
   var rows = [], k = 0;
@@ -81,6 +96,8 @@ window.bench = async function () {
     await run("paulmillr-qr", () => window.pmDefault(c));
     await run("paulmillr-qr max effort", () => window.pmMax(c));
     await run("zxing-cpp", () => window.zxcpp(c));
+    await run("html5-qrcode", () => h5scan(c, true));
+    await run("html5-qrcode own engine", () => h5scan(c, false));
     // what the QRotto scanner page does when the browser has a built in decoder: both, merged
     got["QRotto + BarcodeDetector"] = got.BarcodeDetector == null ? null : Array.from(new Set(got.BarcodeDetector.concat(got.QRotto)));
     var score = {}; for (var d in got) score[d] = got[d] == null ? null : want.filter(w => got[d].indexOf(w) >= 0).length / want.length;

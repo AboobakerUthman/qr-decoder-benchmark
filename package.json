@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "200 damaged QR code pictures, rebuilt from a fixed seed, read by six QR decoders in Chrome. Reproducible, zero setup beyond npm install.",
+  "description": "200 damaged QR code pictures, rebuilt from a fixed seed, read by seven QR decoders in Chrome. Reproducible, zero setup beyond npm install.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -19,6 +19,7 @@
   },
   "dependencies": {
     "@zxing/library": "0.21.3",
+    "html5-qrcode": "2.3.9",
     "jsqr": "1.4.0",
     "puppeteer-core": "^24.0.0",
     "qr": "0.7.2",

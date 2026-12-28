@@ -1,21 +1,23 @@
 # QR decoder benchmark
 
 How well do QR code readers cope with real world damage? This repo builds 200 pictures of QR codes
-with 20 kinds of damage at 10 strengths each, then lets six decoders try every picture inside
+with 20 kinds of damage at 10 strengths each, then lets seven decoders try every picture inside
 headless Chrome. A fixed seed makes the exact same 200 pictures on every machine, so anyone can rerun
 it and check the numbers.
 
 Full write up with charts and example pictures: https://qrotto.com/blog/qr-decoder-test
 
-## Results (28 December 2026)
+## Results (28 December 2026, html5-qrcode added the same day)
 
 | Decoder | Read (of 200) | Wrong text | Mean time per picture |
 |---|---|---|---|
 | BarcodeDetector (Chrome on macOS) | 181 | 0 | 79 ms |
+| html5-qrcode 2.3.9, default settings | 179 | 0 | 87 ms |
 | QRotto reader (`qr-read.js`) | 177 | 0 | 989 ms |
 | zxing-cpp (zxing-wasm 3.1.9) | 171 | 0 | 6 ms |
 | paulmillr/qr 0.7.2 | 154 | 0 | 5 ms |
 | jsQR 1.4.0 | 120 | 0 | 73 ms |
+| html5-qrcode 2.3.9, own engine (BarcodeDetector off) | 116 | 0 | 34 ms |
 | @zxing/library 0.21.3 | 109 | 0 | 43 ms |
 | QRotto + BarcodeDetector merged | 183 | 0 | |
 
@@ -29,6 +31,10 @@ Some findings worth knowing:
 * zxing-cpp is the best pure library: fast and accurate. Its weak spot is a damaged finder corner
   (see [zxing-cpp#1226](https://github.com/zxing-cpp/zxing-cpp/issues/1226)): it misses corner damage
   levels 6 to 8, which the older @zxing/library still reads.
+* html5-qrcode uses the browser's BarcodeDetector when there is one, so in Chrome it scores almost the
+  same (it returns one code at a time, so it loses half a point on the "two codes" pictures). Where
+  there is no BarcodeDetector, such as Safari and Firefox, it falls back to its own engine and reads 116:
+  0 of 10 inverted codes, 1 of 10 noisy, 2 of 10 with glare.
 * jsQR and @zxing/library are still widely used but read noticeably fewer hard pictures.
 
 ## Run it yourself
@@ -60,6 +66,7 @@ simulated phone photo. Level 1 is mild, level 10 is brutal.
 | zxing-cpp | `readBarcodes(imageData, { formats: ["QRCode"], tryHarder: true, maxNumberOfSymbols: 8 })`, invalid results dropped |
 | paulmillr/qr | `decodeQR` with default options, and a second column with `{ effort: Infinity, timeLimit: Infinity }` (same score) |
 | BarcodeDetector | `formats: ["qr_code"]` |
+| html5-qrcode | `new Html5Qrcode(id, { formatsToSupport: [QR_CODE], useBarCodeDetectorIfSupported })` then `scanFile(pngFile, false)`; run once with the default (true) and once with false |
 | QRotto | jsQR plus rescue passes (scaling, rotation, thresholds, windows), 4 s budget |
 
 Scoring: 1 means the right text came back. On the ten "two codes close together" pictures each code
@@ -71,7 +78,7 @@ text returned that was not in the picture.
 - `bench.html` builds the pictures and runs the decoders in the page
 - `bench.mjs` serves this folder locally, drives headless Chrome, writes and prints the results
 - `qr-read.js` the QRotto reader, as used on [qrotto.com](https://qrotto.com/qr-scanner)
-- `results/` every published run (15 Dec: first four decoders, 26 Dec: added paulmillr/qr, 28 Dec: added zxing-cpp)
+- `results/` every published run (15 Dec: first four decoders, 26 Dec: added paulmillr/qr, 28 Dec: added zxing-cpp, then html5-qrcode)
 
 ## Adding a decoder
 
