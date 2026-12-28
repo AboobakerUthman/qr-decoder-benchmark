@@ -19,6 +19,11 @@ import { prepareZXingModule, readBarcodes } from "/node_modules/zxing-wasm/dist/
 prepareZXingModule({ overrides: { locateFile: (p, pre) => p.endsWith(".wasm") ? "/node_modules/zxing-wasm/dist/reader/zxing_reader.wasm" : pre + p }, fireImmediately: true });
 window.zxcpp = async c => { var im = c.getContext("2d", { willReadFrequently: true }).getImageData(0, 0, c.width, c.height);
   try { return (await readBarcodes(im, { formats: ["QRCode"], tryHarder: true, maxNumberOfSymbols: 8 })).filter(r => r.isValid).map(r => r.text); } catch (e) { return []; } };
+// ZBar through @undecaf/zbar-wasm (WebAssembly build of the C ZBar reader), wasm inlined in the module. QR only.
+import { ZBarScanner, ZBarSymbolType, ZBarConfigType, scanImageData } from "/node_modules/@undecaf/zbar-wasm/dist/inlined/index.mjs";
+var zbScanner = ZBarScanner.create().then(sc => { sc.setConfig(ZBarSymbolType.ZBAR_NONE, ZBarConfigType.ZBAR_CFG_ENABLE, 0); sc.setConfig(ZBarSymbolType.ZBAR_QRCODE, ZBarConfigType.ZBAR_CFG_ENABLE, 1); return sc; });
+window.zbar = async c => { var im = c.getContext("2d", { willReadFrequently: true }).getImageData(0, 0, c.width, c.height);
+  try { return (await scanImageData(im, await zbScanner)).map(sym => sym.decode()); } catch (e) { return []; } };
 window.pmReady = true;
 </script>
 <script>
@@ -98,6 +103,7 @@ window.bench = async function () {
     await run("zxing-cpp", () => window.zxcpp(c));
     await run("html5-qrcode", () => h5scan(c, true));
     await run("html5-qrcode own engine", () => h5scan(c, false));
+    await run("ZBar", () => window.zbar(c));
     // what the QRotto scanner page does when the browser has a built in decoder: both, merged
     got["QRotto + BarcodeDetector"] = got.BarcodeDetector == null ? null : Array.from(new Set(got.BarcodeDetector.concat(got.QRotto)));
     var score = {}; for (var d in got) score[d] = got[d] == null ? null : want.filter(w => got[d].indexOf(w) >= 0).length / want.length;
