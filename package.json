@@ -1,0 +1,28 @@
+{
+  "name": "qr-decoder-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "200 damaged QR code pictures, rebuilt from a fixed seed, read by six QR decoders in Chrome. Reproducible, zero setup beyond npm install.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AboobakerUthman/qr-decoder-benchmark.git"
+  },
+  "homepage": "https://qrotto.com/blog/qr-decoder-test",
+  "scripts": {
+    "bench": "node bench.mjs",
+    "bench:images": "node bench.mjs --images"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@zxing/library": "0.21.3",
+    "jsqr": "1.4.0",
+    "puppeteer-core": "^24.0.0",
+    "qr": "0.7.2",
+    "qrcode-generator": "1.4.4",
+    "zxing-wasm": "3.1.9"
+  }
+}

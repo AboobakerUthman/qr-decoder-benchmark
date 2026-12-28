@@ -1,0 +1,6411 @@
+{
+ "meta": {
+  "date": "2026-12-26T13:11:09.948Z",
+  "platform": "darwin",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "barcodeDetector": true,
+  "seconds": 195
+ },
+ "rows": [
+  {
+   "kind": "Blur",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 82.19999999925494,
+    "ZXing": 91,
+    "BarcodeDetector": 1339.4000000022352,
+    "QRotto": 102.29999999701977,
+    "paulmillr-qr": 13.400000002235174,
+    "paulmillr-qr max effort": 4.099999997764826
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 31,
+    "ZXing": 25.599999997764826,
+    "BarcodeDetector": 46.30000000074506,
+    "QRotto": 89.60000000149012,
+    "paulmillr-qr": 6,
+    "paulmillr-qr max effort": 3.899999998509884
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 21.300000000745058,
+    "ZXing": 21.5,
+    "BarcodeDetector": 50.399999998509884,
+    "QRotto": 86.90000000223517,
+    "paulmillr-qr": 4.399999998509884,
+    "paulmillr-qr max effort": 4.100000001490116
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 21.800000000745058,
+    "ZXing": 33.19999999925494,
+    "BarcodeDetector": 46.600000001490116,
+    "QRotto": 88.19999999925494,
+    "paulmillr-qr": 7.600000001490116,
+    "paulmillr-qr max effort": 6.299999997019768
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 26.800000000745058,
+    "ZXing": 25.399999998509884,
+    "BarcodeDetector": 43.30000000074506,
+    "QRotto": 86.19999999925494,
+    "paulmillr-qr": 3.699999999254942,
+    "paulmillr-qr max effort": 3.7000000029802322
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 22.299999997019768,
+    "ZXing": 22.400000002235174,
+    "BarcodeDetector": 41.899999998509884,
+    "QRotto": 87.19999999925494,
+    "paulmillr-qr": 4.5,
+    "paulmillr-qr max effort": 2.7000000029802322
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 33.399999998509884,
+    "ZXing": 26.199999999254942,
+    "BarcodeDetector": 42.20000000298023,
+    "QRotto": 257.69999999925494,
+    "paulmillr-qr": 2.899999998509884,
+    "paulmillr-qr max effort": 2.699999999254942
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 0,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 39.19999999925494,
+    "ZXing": 29.200000002980232,
+    "BarcodeDetector": 78.5,
+    "QRotto": 1538,
+    "paulmillr-qr": 6.799999997019768,
+    "paulmillr-qr max effort": 5.900000002235174
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.70000000298023,
+    "ZXing": 39.29999999701977,
+    "BarcodeDetector": 47.900000002235174,
+    "QRotto": 1732.800000000745,
+    "paulmillr-qr": 4.299999997019768,
+    "paulmillr-qr max effort": 4.600000001490116
+   }
+  },
+  {
+   "kind": "Blur",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 39.5,
+    "ZXing": 33.399999998509884,
+    "BarcodeDetector": 53,
+    "QRotto": 1617.6000000014901,
+    "paulmillr-qr": 4.399999998509884,
+    "paulmillr-qr max effort": 4.400000002235174
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 32.400000002235174,
+    "ZXing": 33.099999997764826,
+    "BarcodeDetector": 47.70000000298023,
+    "QRotto": 106.59999999776483,
+    "paulmillr-qr": 2.600000001490116,
+    "paulmillr-qr max effort": 2.399999998509884
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.099999997764826,
+    "ZXing": 25,
+    "BarcodeDetector": 49.20000000298023,
+    "QRotto": 107.79999999701977,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.400000002235174
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.099999997764826,
+    "ZXing": 26.300000000745058,
+    "BarcodeDetector": 47.5,
+    "QRotto": 120.69999999925494,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.600000001490116
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 25.199999999254942,
+    "ZXing": 21.800000000745058,
+    "BarcodeDetector": 47.69999999925494,
+    "QRotto": 140,
+    "paulmillr-qr": 3.100000001490116,
+    "paulmillr-qr max effort": 2.899999998509884
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27,
+    "ZXing": 25.099999997764826,
+    "BarcodeDetector": 45.70000000298023,
+    "QRotto": 133.29999999701977,
+    "paulmillr-qr": 2.7000000029802322,
+    "paulmillr-qr max effort": 2.599999997764826
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 24.800000000745058,
+    "ZXing": 29.699999999254942,
+    "BarcodeDetector": 48.30000000074506,
+    "QRotto": 127.89999999850988,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27.5,
+    "ZXing": 26.799999997019768,
+    "BarcodeDetector": 45.400000002235174,
+    "QRotto": 124,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.599999997764826
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.399999998509884,
+    "ZXing": 29.5,
+    "BarcodeDetector": 46.5,
+    "QRotto": 143.19999999925494,
+    "paulmillr-qr": 4,
+    "paulmillr-qr max effort": 3.900000002235174
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 24.800000000745058,
+    "ZXing": 29.399999998509884,
+    "BarcodeDetector": 46,
+    "QRotto": 126.40000000223517,
+    "paulmillr-qr": 3.699999999254942,
+    "paulmillr-qr max effort": 3.399999998509884
+   }
+  },
+  {
+   "kind": "Motion blur",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 35.399999998509884,
+    "ZXing": 34.600000001490116,
+    "BarcodeDetector": 54,
+    "QRotto": 1689.8999999985099,
+    "paulmillr-qr": 3.800000000745058,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 25.699999999254942,
+    "ZXing": 29.300000000745058,
+    "BarcodeDetector": 45.79999999701977,
+    "QRotto": 113,
+    "paulmillr-qr": 3,
+    "paulmillr-qr max effort": 2.800000000745058
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.799999997019768,
+    "ZXing": 21.400000002235174,
+    "BarcodeDetector": 48.19999999925494,
+    "QRotto": 108.89999999850988,
+    "paulmillr-qr": 2.7000000029802322,
+    "paulmillr-qr max effort": 2.699999999254942
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.5,
+    "ZXing": 20.5,
+    "BarcodeDetector": 44,
+    "QRotto": 113.59999999776483,
+    "paulmillr-qr": 3.2000000029802322,
+    "paulmillr-qr max effort": 2.7999999970197678
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 28.199999999254942,
+    "ZXing": 24.5,
+    "BarcodeDetector": 45.100000001490116,
+    "QRotto": 124.89999999850988,
+    "paulmillr-qr": 2.800000000745058,
+    "paulmillr-qr max effort": 2.699999999254942
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.900000002235174,
+    "ZXing": 19.599999997764826,
+    "BarcodeDetector": 46.900000002235174,
+    "QRotto": 189.09999999776483,
+    "paulmillr-qr": 4,
+    "paulmillr-qr max effort": 3.900000002235174
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.20000000298023,
+    "ZXing": 31.5,
+    "BarcodeDetector": 47.79999999701977,
+    "QRotto": 187.40000000223517,
+    "paulmillr-qr": 4.399999998509884,
+    "paulmillr-qr max effort": 5.400000002235174
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 35,
+    "ZXing": 26.300000000745058,
+    "BarcodeDetector": 46.899999998509884,
+    "QRotto": 180.10000000149012,
+    "paulmillr-qr": 3.600000001490116,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 32.5,
+    "ZXing": 21.600000001490116,
+    "BarcodeDetector": 45.899999998509884,
+    "QRotto": 199.60000000149012,
+    "paulmillr-qr": 3.7999999970197678,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 29.5,
+    "ZXing": 30.799999997019768,
+    "BarcodeDetector": 46,
+    "QRotto": 169,
+    "paulmillr-qr": 4.200000002980232,
+    "paulmillr-qr max effort": 3.7999999970197678
+   }
+  },
+  {
+   "kind": "Low contrast",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.30000000074506,
+    "ZXing": 29.100000001490116,
+    "BarcodeDetector": 47.599999997764826,
+    "QRotto": 180.40000000223517,
+    "paulmillr-qr": 3.599999997764826,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 753.3999999985099,
+    "ZXing": 35.100000001490116,
+    "BarcodeDetector": 61.399999998509884,
+    "QRotto": 213.69999999925494,
+    "paulmillr-qr": 3.400000002235174,
+    "paulmillr-qr max effort": 3.2999999970197678
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 52.30000000074506,
+    "ZXing": 24.900000002235174,
+    "BarcodeDetector": 57.399999998509884,
+    "QRotto": 229,
+    "paulmillr-qr": 4.899999998509884,
+    "paulmillr-qr max effort": 2.800000000745058
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 41.600000001490116,
+    "ZXing": 25.699999999254942,
+    "BarcodeDetector": 46.399999998509884,
+    "QRotto": 252.5,
+    "paulmillr-qr": 2.800000000745058,
+    "paulmillr-qr max effort": 2.7999999970197678
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 41.600000001490116,
+    "ZXing": 33.099999997764826,
+    "BarcodeDetector": 45.400000002235174,
+    "QRotto": 261.19999999925494,
+    "paulmillr-qr": 4.300000000745058,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 41.5,
+    "ZXing": 33.399999998509884,
+    "BarcodeDetector": 46.20000000298023,
+    "QRotto": 234.59999999776483,
+    "paulmillr-qr": 4.600000001490116,
+    "paulmillr-qr max effort": 4.5
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 39.19999999925494,
+    "ZXing": 27.099999997764826,
+    "BarcodeDetector": 46.900000002235174,
+    "QRotto": 235,
+    "paulmillr-qr": 4.399999998509884,
+    "paulmillr-qr max effort": 3.600000001490116
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.30000000074506,
+    "ZXing": 38.399999998509884,
+    "BarcodeDetector": 47.19999999925494,
+    "QRotto": 1605.6000000014901,
+    "paulmillr-qr": 4.5,
+    "paulmillr-qr max effort": 4.599999997764826
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 41.30000000074506,
+    "ZXing": 34.400000002235174,
+    "BarcodeDetector": 66.89999999850988,
+    "QRotto": 1668.1000000014901,
+    "paulmillr-qr": 3.7999999970197678,
+    "paulmillr-qr max effort": 3.600000001490116
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 38.599999997764826,
+    "ZXing": 45.900000002235174,
+    "BarcodeDetector": 45.899999998509884,
+    "QRotto": 1702,
+    "paulmillr-qr": 4.400000002235174,
+    "paulmillr-qr max effort": 4.5
+   }
+  },
+  {
+   "kind": "Dim light",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 35.80000000074506,
+    "ZXing": 34.80000000074506,
+    "BarcodeDetector": 57.100000001490116,
+    "QRotto": 1575.699999999255,
+    "paulmillr-qr": 4.300000000745058,
+    "paulmillr-qr max effort": 4.399999998509884
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 50.100000001490116,
+    "ZXing": 42.19999999925494,
+    "BarcodeDetector": 53.69999999925494,
+    "QRotto": 125.60000000149012,
+    "paulmillr-qr": 3.599999997764826,
+    "paulmillr-qr max effort": 3.300000000745058
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 28.400000002235174,
+    "ZXing": 27.099999997764826,
+    "BarcodeDetector": 46.69999999925494,
+    "QRotto": 118,
+    "paulmillr-qr": 4.700000002980232,
+    "paulmillr-qr max effort": 4
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 29.699999999254942,
+    "ZXing": 33.899999998509884,
+    "BarcodeDetector": 59.100000001490116,
+    "QRotto": 127.89999999850988,
+    "paulmillr-qr": 3.100000001490116,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 30.5,
+    "ZXing": 31,
+    "BarcodeDetector": 60.899999998509884,
+    "QRotto": 130.5,
+    "paulmillr-qr": 3.199999999254942,
+    "paulmillr-qr max effort": 2.900000002235174
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 40.79999999701977,
+    "ZXing": 34.600000001490116,
+    "BarcodeDetector": 57.69999999925494,
+    "QRotto": 135.19999999925494,
+    "paulmillr-qr": 3.400000002235174,
+    "paulmillr-qr max effort": 3.300000000745058
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 40.5,
+    "ZXing": 33.30000000074506,
+    "BarcodeDetector": 62.19999999925494,
+    "QRotto": 131.19999999925494,
+    "paulmillr-qr": 7.199999999254942,
+    "paulmillr-qr max effort": 5.100000001490116
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 30.100000001490116,
+    "ZXing": 28.5,
+    "BarcodeDetector": 45.599999997764826,
+    "QRotto": 126.80000000074506,
+    "paulmillr-qr": 3.800000000745058,
+    "paulmillr-qr max effort": 3.699999999254942
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 28.699999999254942,
+    "ZXing": 24.399999998509884,
+    "BarcodeDetector": 46.900000002235174,
+    "QRotto": 114.19999999925494,
+    "paulmillr-qr": 2.699999999254942,
+    "paulmillr-qr max effort": 2.400000002235174
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 28.300000000745058,
+    "ZXing": 33.5,
+    "BarcodeDetector": 48.29999999701977,
+    "QRotto": 109.80000000074506,
+    "paulmillr-qr": 2.600000001490116,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "Uneven light",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27.800000000745058,
+    "ZXing": 22.600000001490116,
+    "BarcodeDetector": 44.899999998509884,
+    "QRotto": 122.10000000149012,
+    "paulmillr-qr": 3,
+    "paulmillr-qr max effort": 2.800000000745058
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.19999999925494,
+    "ZXing": 24,
+    "BarcodeDetector": 45.70000000298023,
+    "QRotto": 116.29999999701977,
+    "paulmillr-qr": 3.600000001490116,
+    "paulmillr-qr max effort": 3.699999999254942
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 30.100000001490116,
+    "ZXing": 24.099999997764826,
+    "BarcodeDetector": 44.19999999925494,
+    "QRotto": 120.80000000074506,
+    "paulmillr-qr": 7.5,
+    "paulmillr-qr max effort": 5.800000000745058
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 41.69999999925494,
+    "ZXing": 34,
+    "BarcodeDetector": 46.19999999925494,
+    "QRotto": 269.3999999985099,
+    "paulmillr-qr": 7.800000000745058,
+    "paulmillr-qr max effort": 6.5
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 40.30000000074506,
+    "ZXing": 42.399999998509884,
+    "BarcodeDetector": 46.30000000074506,
+    "QRotto": 254.59999999776483,
+    "paulmillr-qr": 5.5,
+    "paulmillr-qr max effort": 5.600000001490116
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 51.099999997764826,
+    "ZXing": 28.100000001490116,
+    "BarcodeDetector": 46.80000000074506,
+    "QRotto": 261.3999999985099,
+    "paulmillr-qr": 6.300000000745058,
+    "paulmillr-qr max effort": 6.300000000745058
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.19999999925494,
+    "ZXing": 28.700000002980232,
+    "BarcodeDetector": 49.599999997764826,
+    "QRotto": 254.5,
+    "paulmillr-qr": 4.900000002235174,
+    "paulmillr-qr max effort": 4.899999998509884
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 38.599999997764826,
+    "ZXing": 29.5,
+    "BarcodeDetector": 49.80000000074506,
+    "QRotto": 255.40000000223517,
+    "paulmillr-qr": 7.299999997019768,
+    "paulmillr-qr max effort": 7.300000000745058
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.599999997764826,
+    "ZXing": 34.600000001490116,
+    "BarcodeDetector": 47.899999998509884,
+    "QRotto": 252.90000000223517,
+    "paulmillr-qr": 6.099999997764826,
+    "paulmillr-qr max effort": 4.800000000745058
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.5,
+    "ZXing": 26.399999998509884,
+    "BarcodeDetector": 51.20000000298023,
+    "QRotto": 253.39999999850988,
+    "paulmillr-qr": 4.199999999254942,
+    "paulmillr-qr max effort": 4.100000001490116
+   }
+  },
+  {
+   "kind": "Glare",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 33.400000002235174,
+    "ZXing": 32.399999998509884,
+    "BarcodeDetector": 51.600000001490116,
+    "QRotto": 262.79999999701977,
+    "paulmillr-qr": 3.5,
+    "paulmillr-qr max effort": 3.600000001490116
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 32.100000001490116,
+    "ZXing": 21.899999998509884,
+    "BarcodeDetector": 47.69999999925494,
+    "QRotto": 112.40000000223517,
+    "paulmillr-qr": 3.099999997764826,
+    "paulmillr-qr max effort": 3
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 460.29999999701977,
+    "ZXing": 27.800000000745058,
+    "BarcodeDetector": 47.100000001490116,
+    "QRotto": 1416.8999999985099,
+    "paulmillr-qr": 4,
+    "paulmillr-qr max effort": 3.699999999254942
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 527.7000000029802,
+    "ZXing": 32.5,
+    "BarcodeDetector": 47.899999998509884,
+    "QRotto": 1510.199999999255,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.400000002235174
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 532.9000000022352,
+    "ZXing": 27.099999997764826,
+    "BarcodeDetector": 48.600000001490116,
+    "QRotto": 1779.699999999255,
+    "paulmillr-qr": 3,
+    "paulmillr-qr max effort": 2.899999998509884
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 525.2999999970198,
+    "ZXing": 26.600000001490116,
+    "BarcodeDetector": 46.5,
+    "QRotto": 1835.1000000014901,
+    "paulmillr-qr": 2.7999999970197678,
+    "paulmillr-qr max effort": 2.7000000029802322
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 545.8999999985099,
+    "ZXing": 50.900000002235174,
+    "BarcodeDetector": 49.69999999925494,
+    "QRotto": 2287.199999999255,
+    "paulmillr-qr": 3,
+    "paulmillr-qr max effort": 3
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 574.1000000014901,
+    "ZXing": 43.5,
+    "BarcodeDetector": 47.399999998509884,
+    "QRotto": 2340.60000000149,
+    "paulmillr-qr": 2.800000000745058,
+    "paulmillr-qr max effort": 2.699999999254942
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 570.9000000022352,
+    "ZXing": 31.899999998509884,
+    "BarcodeDetector": 47.100000001490116,
+    "QRotto": 2386.89999999851,
+    "paulmillr-qr": 2.600000001490116,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 0,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 557.8000000007451,
+    "ZXing": 44.79999999701977,
+    "BarcodeDetector": 46.900000002235174,
+    "QRotto": 5686.89999999851,
+    "paulmillr-qr": 2.900000002235174,
+    "paulmillr-qr max effort": 2.7999999970197678
+   }
+  },
+  {
+   "kind": "Noise",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 0,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 491,
+    "ZXing": 40.100000001490116,
+    "BarcodeDetector": 990.8999999985099,
+    "QRotto": 5693.10000000149,
+    "paulmillr-qr": 2.699999999254942,
+    "paulmillr-qr max effort": 2.899999998509884
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 1,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 17.400000002235174,
+    "ZXing": 23.599999997764826,
+    "BarcodeDetector": 45.100000001490116,
+    "QRotto": 34.399999998509884,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1.1000000014901161
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 2,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 8.899999998509884,
+    "ZXing": 21.399999998509884,
+    "BarcodeDetector": 42.100000001490116,
+    "QRotto": 32.80000000074506,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1.0999999977648258
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 3,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 11.699999999254942,
+    "ZXing": 17.300000000745058,
+    "BarcodeDetector": 1126.4000000022352,
+    "QRotto": 28.5,
+    "paulmillr-qr": 0.7999999970197678,
+    "paulmillr-qr max effort": 0.8000000007450581
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 4,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 9.5,
+    "ZXing": 14,
+    "BarcodeDetector": 42.30000000074506,
+    "QRotto": 32.80000000074506,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 5,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 10.600000001490116,
+    "ZXing": 14.299999997019768,
+    "BarcodeDetector": 44.5,
+    "QRotto": 33.900000002235174,
+    "paulmillr-qr": 0.8999999985098839,
+    "paulmillr-qr max effort": 0.9000000022351742
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 6,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 10.199999999254942,
+    "ZXing": 15.399999998509884,
+    "BarcodeDetector": 43.400000002235174,
+    "QRotto": 37.599999997764826,
+    "paulmillr-qr": 1.1000000014901161,
+    "paulmillr-qr max effort": 0.8999999985098839
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 7,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 11.199999999254942,
+    "ZXing": 16.199999999254942,
+    "BarcodeDetector": 43.30000000074506,
+    "QRotto": 34.100000001490116,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 0.8999999985098839
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 8,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 9.900000002235174,
+    "ZXing": 16,
+    "BarcodeDetector": 43.099999997764826,
+    "QRotto": 33.600000001490116,
+    "paulmillr-qr": 1.199999999254942,
+    "paulmillr-qr max effort": 1.199999999254942
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 9,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 10.400000002235174,
+    "ZXing": 15.299999997019768,
+    "BarcodeDetector": 45.400000002235174,
+    "QRotto": 34,
+    "paulmillr-qr": 0.8999999985098839,
+    "paulmillr-qr max effort": 0.8000000007450581
+   }
+  },
+  {
+   "kind": "JPEG compression",
+   "level": 10,
+   "w": 300,
+   "h": 300,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 10.700000002980232,
+    "ZXing": 15.799999997019768,
+    "BarcodeDetector": 43.400000002235174,
+    "QRotto": 33.69999999925494,
+    "paulmillr-qr": 0.8000000007450581,
+    "paulmillr-qr max effort": 0.8999999985098839
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 1,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 101,
+    "ZXing": 93.09999999776483,
+    "BarcodeDetector": 77.60000000149012,
+    "QRotto": 3985.199999999255,
+    "paulmillr-qr": 13.699999999254942,
+    "paulmillr-qr max effort": 13.899999998509884
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 2,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 117.69999999925494,
+    "ZXing": 59.099999997764826,
+    "BarcodeDetector": 68.40000000223517,
+    "QRotto": 4012.89999999851,
+    "paulmillr-qr": 13.100000001490116,
+    "paulmillr-qr max effort": 13.300000000745058
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 3,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 104,
+    "ZXing": 75.79999999701977,
+    "BarcodeDetector": 70.90000000223517,
+    "QRotto": 4000.89999999851,
+    "paulmillr-qr": 11.199999999254942,
+    "paulmillr-qr max effort": 11.600000001490116
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 4,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 95.70000000298023,
+    "ZXing": 59,
+    "BarcodeDetector": 65.29999999701977,
+    "QRotto": 4056.300000000745,
+    "paulmillr-qr": 15.300000000745058,
+    "paulmillr-qr max effort": 15
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 5,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 108.29999999701977,
+    "ZXing": 66.40000000223517,
+    "BarcodeDetector": 72.69999999925494,
+    "QRotto": 4007,
+    "paulmillr-qr": 12.5,
+    "paulmillr-qr max effort": 11.800000000745058
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 6,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 93.59999999776483,
+    "ZXing": 67.5,
+    "BarcodeDetector": 78.90000000223517,
+    "QRotto": 3957.39999999851,
+    "paulmillr-qr": 12.199999999254942,
+    "paulmillr-qr max effort": 12.5
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 7,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 86.39999999850988,
+    "ZXing": 63.30000000074506,
+    "BarcodeDetector": 66.59999999776483,
+    "QRotto": 3998.2000000029802,
+    "paulmillr-qr": 10.5,
+    "paulmillr-qr max effort": 10.799999997019768
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 8,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 94.10000000149012,
+    "ZXing": 49.5,
+    "BarcodeDetector": 70.10000000149012,
+    "QRotto": 3995.900000002235,
+    "paulmillr-qr": 11,
+    "paulmillr-qr max effort": 11.5
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 9,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 95.39999999850988,
+    "ZXing": 69.80000000074506,
+    "BarcodeDetector": 67.60000000149012,
+    "QRotto": 3932.599999997765,
+    "paulmillr-qr": 14.400000002235174,
+    "paulmillr-qr max effort": 17.099999997764826
+   }
+  },
+  {
+   "kind": "Small in a big photo",
+   "level": 10,
+   "w": 1400,
+   "h": 1050,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 96,
+    "ZXing": 77.90000000223517,
+    "BarcodeDetector": 62.80000000074506,
+    "QRotto": 3998.199999999255,
+    "paulmillr-qr": 14.199999999254942,
+    "paulmillr-qr max effort": 14.5
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 1,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 38.69999999925494,
+    "ZXing": 47.70000000298023,
+    "BarcodeDetector": 49.29999999701977,
+    "QRotto": 161.5,
+    "paulmillr-qr": 3.7000000029802322,
+    "paulmillr-qr max effort": 3.7999999970197678
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 2,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 30.899999998509884,
+    "ZXing": 27.600000001490116,
+    "BarcodeDetector": 48.5,
+    "QRotto": 140.5,
+    "paulmillr-qr": 3.2999999970197678,
+    "paulmillr-qr max effort": 3.300000000745058
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 3,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 30,
+    "ZXing": 26.899999998509884,
+    "BarcodeDetector": 49.400000002235174,
+    "QRotto": 142.5,
+    "paulmillr-qr": 3.300000000745058,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 4,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 33.69999999925494,
+    "ZXing": 38,
+    "BarcodeDetector": 45.100000001490116,
+    "QRotto": 146.89999999850988,
+    "paulmillr-qr": 3.900000002235174,
+    "paulmillr-qr max effort": 3.599999997764826
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 5,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 33.70000000298023,
+    "ZXing": 28.599999997764826,
+    "BarcodeDetector": 47.100000001490116,
+    "QRotto": 161.59999999776483,
+    "paulmillr-qr": 4,
+    "paulmillr-qr max effort": 3.900000002235174
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 6,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.600000001490116,
+    "ZXing": 32.30000000074506,
+    "BarcodeDetector": 49.099999997764826,
+    "QRotto": 145.40000000223517,
+    "paulmillr-qr": 4.800000000745058,
+    "paulmillr-qr max effort": 4.099999997764826
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 7,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 38.69999999925494,
+    "ZXing": 25.100000001490116,
+    "BarcodeDetector": 48.899999998509884,
+    "QRotto": 165.60000000149012,
+    "paulmillr-qr": 3.300000000745058,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 8,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.29999999701977,
+    "ZXing": 28,
+    "BarcodeDetector": 47.20000000298023,
+    "QRotto": 150.79999999701977,
+    "paulmillr-qr": 3.400000002235174,
+    "paulmillr-qr max effort": 3.099999997764826
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 9,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 31.5,
+    "ZXing": 22.899999998509884,
+    "BarcodeDetector": 45.80000000074506,
+    "QRotto": 152.80000000074506,
+    "paulmillr-qr": 3.399999998509884,
+    "paulmillr-qr max effort": 3.400000002235174
+   }
+  },
+  {
+   "kind": "Rotation",
+   "level": 10,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 31.399999998509884,
+    "ZXing": 24.800000000745058,
+    "BarcodeDetector": 50.100000001490116,
+    "QRotto": 142.5,
+    "paulmillr-qr": 3.2999999970197678,
+    "paulmillr-qr max effort": 3.2000000029802322
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 1,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 29.700000002980232,
+    "ZXing": 24,
+    "BarcodeDetector": 54.599999997764826,
+    "QRotto": 143,
+    "paulmillr-qr": 4.100000001490116,
+    "paulmillr-qr max effort": 4.199999999254942
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 2,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27.800000000745058,
+    "ZXing": 25.5,
+    "BarcodeDetector": 48.099999997764826,
+    "QRotto": 123.19999999925494,
+    "paulmillr-qr": 3.400000002235174,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 3,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 26.199999999254942,
+    "ZXing": 25,
+    "BarcodeDetector": 50.100000001490116,
+    "QRotto": 140.30000000074506,
+    "paulmillr-qr": 3.2999999970197678,
+    "paulmillr-qr max effort": 3.400000002235174
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 4,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 25.899999998509884,
+    "ZXing": 25.400000002235174,
+    "BarcodeDetector": 49,
+    "QRotto": 129.5,
+    "paulmillr-qr": 3.199999999254942,
+    "paulmillr-qr max effort": 3.399999998509884
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 5,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 25.099999997764826,
+    "ZXing": 22,
+    "BarcodeDetector": 48.600000001490116,
+    "QRotto": 127.39999999850988,
+    "paulmillr-qr": 3.400000002235174,
+    "paulmillr-qr max effort": 3.2999999970197678
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 6,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27.300000000745058,
+    "ZXing": 24.400000002235174,
+    "BarcodeDetector": 46.099999997764826,
+    "QRotto": 124.80000000074506,
+    "paulmillr-qr": 3.600000001490116,
+    "paulmillr-qr max effort": 3.699999999254942
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 7,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 32.19999999925494,
+    "ZXing": 22.699999999254942,
+    "BarcodeDetector": 45,
+    "QRotto": 141,
+    "paulmillr-qr": 3.199999999254942,
+    "paulmillr-qr max effort": 3.2000000029802322
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 8,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27.799999997019768,
+    "ZXing": 23.300000000745058,
+    "BarcodeDetector": 48.80000000074506,
+    "QRotto": 1186.6000000014901,
+    "paulmillr-qr": 3.599999997764826,
+    "paulmillr-qr max effort": 3.800000000745058
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 9,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 31,
+    "ZXing": 38.5,
+    "BarcodeDetector": 44.30000000074506,
+    "QRotto": 1138.8999999985099,
+    "paulmillr-qr": 3.7000000029802322,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Perspective",
+   "level": 10,
+   "w": 700,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 31.5,
+    "ZXing": 24.299999997019768,
+    "BarcodeDetector": 46.600000001490116,
+    "QRotto": 1143.199999999255,
+    "paulmillr-qr": 3.400000002235174,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 25.900000002235174,
+    "ZXing": 24,
+    "BarcodeDetector": 42.899999998509884,
+    "QRotto": 109.80000000074506,
+    "paulmillr-qr": 4.199999999254942,
+    "paulmillr-qr max effort": 4.199999999254942
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34,
+    "ZXing": 27.299999997019768,
+    "BarcodeDetector": 70.90000000223517,
+    "QRotto": 1775.800000000745,
+    "paulmillr-qr": 8,
+    "paulmillr-qr max effort": 6
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.69999999925494,
+    "ZXing": 34.30000000074506,
+    "BarcodeDetector": 54.30000000074506,
+    "QRotto": 1666.3999999985099,
+    "paulmillr-qr": 10.199999999254942,
+    "paulmillr-qr max effort": 11.400000002235174
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 40.399999998509884,
+    "ZXing": 32.69999999925494,
+    "BarcodeDetector": 54.20000000298023,
+    "QRotto": 1631.5999999977648,
+    "paulmillr-qr": 4.900000002235174,
+    "paulmillr-qr max effort": 4.799999997019768
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.19999999925494,
+    "ZXing": 35.19999999925494,
+    "BarcodeDetector": 55,
+    "QRotto": 1634.1000000014901,
+    "paulmillr-qr": 4.399999998509884,
+    "paulmillr-qr max effort": 4.600000001490116
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 33.399999998509884,
+    "ZXing": 35.80000000074506,
+    "BarcodeDetector": 53.19999999925494,
+    "QRotto": 1560.5,
+    "paulmillr-qr": 4.700000002980232,
+    "paulmillr-qr max effort": 3.899999998509884
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 42.19999999925494,
+    "ZXing": 39.899999998509884,
+    "BarcodeDetector": 56.400000002235174,
+    "QRotto": 1566.699999999255,
+    "paulmillr-qr": 4.099999997764826,
+    "paulmillr-qr max effort": 4.100000001490116
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 32.69999999925494,
+    "ZXing": 34,
+    "BarcodeDetector": 54.100000001490116,
+    "QRotto": 1588.6000000014901,
+    "paulmillr-qr": 4.099999997764826,
+    "paulmillr-qr max effort": 3.600000001490116
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 39.80000000074506,
+    "ZXing": 30.099999997764826,
+    "BarcodeDetector": 47.69999999925494,
+    "QRotto": 1550.6000000014901,
+    "paulmillr-qr": 3.600000001490116,
+    "paulmillr-qr max effort": 3.599999997764826
+   }
+  },
+  {
+   "kind": "Damage in the middle",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 32.80000000074506,
+    "ZXing": 38.600000001490116,
+    "BarcodeDetector": 48.19999999925494,
+    "QRotto": 1527.8999999985099,
+    "paulmillr-qr": 3.800000000745058,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27.100000001490116,
+    "ZXing": 31,
+    "BarcodeDetector": 45.19999999925494,
+    "QRotto": 104.09999999776483,
+    "paulmillr-qr": 2.900000002235174,
+    "paulmillr-qr max effort": 2.800000000745058
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 24.900000002235174,
+    "ZXing": 22.300000000745058,
+    "BarcodeDetector": 47.29999999701977,
+    "QRotto": 116.30000000074506,
+    "paulmillr-qr": 3.900000002235174,
+    "paulmillr-qr max effort": 3.2999999970197678
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.699999999254942,
+    "ZXing": 23.899999998509884,
+    "BarcodeDetector": 46.30000000074506,
+    "QRotto": 105.60000000149012,
+    "paulmillr-qr": 3,
+    "paulmillr-qr max effort": 3
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 22.800000000745058,
+    "ZXing": 20.399999998509884,
+    "BarcodeDetector": 48,
+    "QRotto": 112.30000000074506,
+    "paulmillr-qr": 2.899999998509884,
+    "paulmillr-qr max effort": 2.900000002235174
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 29.699999999254942,
+    "ZXing": 27.699999999254942,
+    "BarcodeDetector": 45.899999998509884,
+    "QRotto": 106.10000000149012,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.399999998509884
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.5,
+    "ZXing": 19.700000002980232,
+    "BarcodeDetector": 45.79999999701977,
+    "QRotto": 140.60000000149012,
+    "paulmillr-qr": 4.199999999254942,
+    "paulmillr-qr max effort": 4.199999999254942
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 42.099999997764826,
+    "ZXing": 31.200000002980232,
+    "BarcodeDetector": 46,
+    "QRotto": 1608,
+    "paulmillr-qr": 4.099999997764826,
+    "paulmillr-qr max effort": 4
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 45.099999997764826,
+    "ZXing": 34.30000000074506,
+    "BarcodeDetector": 44.899999998509884,
+    "QRotto": 1441.9000000022352,
+    "paulmillr-qr": 3.199999999254942,
+    "paulmillr-qr max effort": 3.100000001490116
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 35.400000002235174,
+    "ZXing": 37.30000000074506,
+    "BarcodeDetector": 48.899999998509884,
+    "QRotto": 1768.6000000014901,
+    "paulmillr-qr": 4.299999997019768,
+    "paulmillr-qr max effort": 4.5
+   }
+  },
+  {
+   "kind": "Damage on a corner",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 39.899999998509884,
+    "ZXing": 31.800000000745058,
+    "BarcodeDetector": 54.30000000074506,
+    "QRotto": 1809.300000000745,
+    "paulmillr-qr": 4.699999999254942,
+    "paulmillr-qr max effort": 4.600000001490116
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 46.30000000074506,
+    "ZXing": 41.099999997764826,
+    "BarcodeDetector": 44.600000001490116,
+    "QRotto": 126.30000000074506,
+    "paulmillr-qr": 2.800000000745058,
+    "paulmillr-qr max effort": 2.7999999970197678
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 39.899999998509884,
+    "ZXing": 26,
+    "BarcodeDetector": 49,
+    "QRotto": 153.69999999925494,
+    "paulmillr-qr": 3.100000001490116,
+    "paulmillr-qr max effort": 3
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 39.099999997764826,
+    "ZXing": 31.100000001490116,
+    "BarcodeDetector": 47.5,
+    "QRotto": 113.09999999776483,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.399999998509884
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 32.69999999925494,
+    "ZXing": 23.099999997764826,
+    "BarcodeDetector": 45.5,
+    "QRotto": 114.40000000223517,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 38,
+    "ZXing": 24.899999998509884,
+    "BarcodeDetector": 46.900000002235174,
+    "QRotto": 119,
+    "paulmillr-qr": 2.599999997764826,
+    "paulmillr-qr max effort": 2.600000001490116
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 35.80000000074506,
+    "ZXing": 23.5,
+    "BarcodeDetector": 49,
+    "QRotto": 134.80000000074506,
+    "paulmillr-qr": 2.699999999254942,
+    "paulmillr-qr max effort": 2.599999997764826
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.900000002235174,
+    "ZXing": 26.300000000745058,
+    "BarcodeDetector": 46.69999999925494,
+    "QRotto": 118.69999999925494,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.899999998509884,
+    "ZXing": 22.5,
+    "BarcodeDetector": 47.80000000074506,
+    "QRotto": 152,
+    "paulmillr-qr": 2.599999997764826,
+    "paulmillr-qr max effort": 2.400000002235174
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.30000000074506,
+    "ZXing": 28.899999998509884,
+    "BarcodeDetector": 43.900000002235174,
+    "QRotto": 128.39999999850988,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "Inverted and faded",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.30000000074506,
+    "ZXing": 27,
+    "BarcodeDetector": 46.399999998509884,
+    "QRotto": 136.90000000223517,
+    "paulmillr-qr": 3.599999997764826,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 29.399999998509884,
+    "ZXing": 30.600000001490116,
+    "BarcodeDetector": 45.80000000074506,
+    "QRotto": 109.09999999776483,
+    "paulmillr-qr": 2.800000000745058,
+    "paulmillr-qr max effort": 2.899999998509884
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 25,
+    "ZXing": 23.599999997764826,
+    "BarcodeDetector": 47.5,
+    "QRotto": 141.5,
+    "paulmillr-qr": 3.600000001490116,
+    "paulmillr-qr max effort": 3.600000001490116
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 28.699999999254942,
+    "ZXing": 26.600000001490116,
+    "BarcodeDetector": 46.69999999925494,
+    "QRotto": 105.19999999925494,
+    "paulmillr-qr": 2.600000001490116,
+    "paulmillr-qr max effort": 2.399999998509884
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.099999997764826,
+    "ZXing": 19.900000002235174,
+    "BarcodeDetector": 46.899999998509884,
+    "QRotto": 186.30000000074506,
+    "paulmillr-qr": 2.599999997764826,
+    "paulmillr-qr max effort": 2.400000002235174
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 31.600000001490116,
+    "ZXing": 27.199999999254942,
+    "BarcodeDetector": 46.399999998509884,
+    "QRotto": 144.60000000149012,
+    "paulmillr-qr": 3.699999999254942,
+    "paulmillr-qr max effort": 3.900000002235174
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 32.600000001490116,
+    "ZXing": 25.600000001490116,
+    "BarcodeDetector": 45.29999999701977,
+    "QRotto": 262.5,
+    "paulmillr-qr": 3.5,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 30.699999999254942,
+    "ZXing": 31.399999998509884,
+    "BarcodeDetector": 48.600000001490116,
+    "QRotto": 1592.199999999255,
+    "paulmillr-qr": 3.900000002235174,
+    "paulmillr-qr max effort": 3.699999999254942
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.80000000074506,
+    "ZXing": 34,
+    "BarcodeDetector": 46.100000001490116,
+    "QRotto": 271.0999999977648,
+    "paulmillr-qr": 3,
+    "paulmillr-qr max effort": 3
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 40.19999999925494,
+    "ZXing": 24.800000000745058,
+    "BarcodeDetector": 45.5,
+    "QRotto": 190.5,
+    "paulmillr-qr": 2.699999999254942,
+    "paulmillr-qr max effort": 2.699999999254942
+   }
+  },
+  {
+   "kind": "Colour on colour",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.19999999925494,
+    "ZXing": 23.800000000745058,
+    "BarcodeDetector": 46.400000002235174,
+    "QRotto": 177,
+    "paulmillr-qr": 2.699999999254942,
+    "paulmillr-qr max effort": 2.800000000745058
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27.199999999254942,
+    "ZXing": 25.100000001490116,
+    "BarcodeDetector": 47.399999998509884,
+    "QRotto": 144.10000000149012,
+    "paulmillr-qr": 6.099999997764826,
+    "paulmillr-qr max effort": 5
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 138.30000000074506,
+    "ZXing": 66.80000000074506,
+    "BarcodeDetector": 168.5,
+    "QRotto": 159.09999999776483,
+    "paulmillr-qr": 5.300000000745058,
+    "paulmillr-qr max effort": 4.199999999254942
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 71.09999999776483,
+    "ZXing": 71.20000000298023,
+    "BarcodeDetector": 167.29999999701977,
+    "QRotto": 159.60000000149012,
+    "paulmillr-qr": 3.300000000745058,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 27.099999997764826,
+    "ZXing": 23.600000001490116,
+    "BarcodeDetector": 64.5,
+    "QRotto": 153.80000000074506,
+    "paulmillr-qr": 6,
+    "paulmillr-qr max effort": 5.599999997764826
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 45.099999997764826,
+    "ZXing": 30.300000000745058,
+    "BarcodeDetector": 50.19999999925494,
+    "QRotto": 166.30000000074506,
+    "paulmillr-qr": 3.900000002235174,
+    "paulmillr-qr max effort": 3.699999999254942
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 43,
+    "ZXing": 51,
+    "BarcodeDetector": 48.20000000298023,
+    "QRotto": 184.29999999701977,
+    "paulmillr-qr": 3.400000002235174,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 75.30000000074506,
+    "ZXing": 30.800000000745058,
+    "BarcodeDetector": 66.5,
+    "QRotto": 220.30000000074506,
+    "paulmillr-qr": 3.099999997764826,
+    "paulmillr-qr max effort": 3.300000000745058
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 43.600000001490116,
+    "ZXing": 32.19999999925494,
+    "BarcodeDetector": 85,
+    "QRotto": 224.5,
+    "paulmillr-qr": 4,
+    "paulmillr-qr max effort": 4
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 68.39999999850988,
+    "ZXing": 59.399999998509884,
+    "BarcodeDetector": 94.20000000298023,
+    "QRotto": 355.8999999985099,
+    "paulmillr-qr": 7,
+    "paulmillr-qr max effort": 3.800000000745058
+   }
+  },
+  {
+   "kind": "Screen lines",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 78.5,
+    "ZXing": 91.19999999925494,
+    "BarcodeDetector": 182.30000000074506,
+    "QRotto": 505.79999999701977,
+    "paulmillr-qr": 5.800000000745058,
+    "paulmillr-qr max effort": 4.5
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 1,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 149.5,
+    "ZXing": 54.80000000074506,
+    "BarcodeDetector": 120.09999999776483,
+    "QRotto": 183.40000000223517,
+    "paulmillr-qr": 5,
+    "paulmillr-qr max effort": 4.899999998509884
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 2,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.5,
+    "ZXing": 28.300000000745058,
+    "BarcodeDetector": 46.100000001490116,
+    "QRotto": 191.5,
+    "paulmillr-qr": 3.599999997764826,
+    "paulmillr-qr max effort": 3.800000000745058
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 3,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.900000002235174,
+    "ZXing": 38.599999997764826,
+    "BarcodeDetector": 47,
+    "QRotto": 198.5,
+    "paulmillr-qr": 4.600000001490116,
+    "paulmillr-qr max effort": 4.600000001490116
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 4,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 39.19999999925494,
+    "ZXing": 28.200000002980232,
+    "BarcodeDetector": 47.599999997764826,
+    "QRotto": 190.90000000223517,
+    "paulmillr-qr": 4.099999997764826,
+    "paulmillr-qr max effort": 3.900000002235174
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 5,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 41,
+    "ZXing": 31.699999999254942,
+    "BarcodeDetector": 46.5,
+    "QRotto": 188.30000000074506,
+    "paulmillr-qr": 3.600000001490116,
+    "paulmillr-qr max effort": 3.300000000745058
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 6,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 40.19999999925494,
+    "ZXing": 26,
+    "BarcodeDetector": 52.100000001490116,
+    "QRotto": 210.80000000074506,
+    "paulmillr-qr": 4.599999997764826,
+    "paulmillr-qr max effort": 4.5
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 7,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 44.5,
+    "ZXing": 36.69999999925494,
+    "BarcodeDetector": 48.69999999925494,
+    "QRotto": 186.60000000149012,
+    "paulmillr-qr": 3.399999998509884,
+    "paulmillr-qr max effort": 3.699999999254942
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 8,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.80000000074506,
+    "ZXing": 25.799999997019768,
+    "BarcodeDetector": 51.20000000298023,
+    "QRotto": 187,
+    "paulmillr-qr": 3.399999998509884,
+    "paulmillr-qr max effort": 3.399999998509884
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 9,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 33.69999999925494,
+    "ZXing": 30.399999998509884,
+    "BarcodeDetector": 50.30000000074506,
+    "QRotto": 167.69999999925494,
+    "paulmillr-qr": 3.5,
+    "paulmillr-qr max effort": 3.399999998509884
+   }
+  },
+  {
+   "kind": "Busy background",
+   "level": 10,
+   "w": 700,
+   "h": 700,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 52.30000000074506,
+    "ZXing": 31.199999999254942,
+    "BarcodeDetector": 50.30000000074506,
+    "QRotto": 1855.5,
+    "paulmillr-qr": 5.399999998509884,
+    "paulmillr-qr max effort": 5.300000000745058
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 1,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 37.600000001490116,
+    "ZXing": 50.5,
+    "BarcodeDetector": 48.100000001490116,
+    "QRotto": 108.60000000149012,
+    "paulmillr-qr": 2.699999999254942,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 2,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 24.099999997764826,
+    "ZXing": 24.199999999254942,
+    "BarcodeDetector": 47,
+    "QRotto": 111,
+    "paulmillr-qr": 2.399999998509884,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 3,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 24,
+    "ZXing": 21.100000001490116,
+    "BarcodeDetector": 47.79999999701977,
+    "QRotto": 110.70000000298023,
+    "paulmillr-qr": 2.699999999254942,
+    "paulmillr-qr max effort": 2.599999997764826
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 4,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 24,
+    "ZXing": 24.400000002235174,
+    "BarcodeDetector": 48.79999999701977,
+    "QRotto": 106.80000000074506,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 5,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 24.399999998509884,
+    "ZXing": 23.300000000745058,
+    "BarcodeDetector": 49,
+    "QRotto": 125.60000000149012,
+    "paulmillr-qr": 2.599999997764826,
+    "paulmillr-qr max effort": 2.400000002235174
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 6,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.800000000745058,
+    "ZXing": 24.099999997764826,
+    "BarcodeDetector": 48.20000000298023,
+    "QRotto": 109,
+    "paulmillr-qr": 2.599999997764826,
+    "paulmillr-qr max effort": 2.400000002235174
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 7,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 23.600000001490116,
+    "ZXing": 20.800000000745058,
+    "BarcodeDetector": 46.80000000074506,
+    "QRotto": 118.29999999701977,
+    "paulmillr-qr": 2.600000001490116,
+    "paulmillr-qr max effort": 2.600000001490116
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 8,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 22.799999997019768,
+    "ZXing": 27.900000002235174,
+    "BarcodeDetector": 45.5,
+    "QRotto": 107.19999999925494,
+    "paulmillr-qr": 2.5,
+    "paulmillr-qr max effort": 2.5
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 9,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.5,
+    "ZXing": 22.100000001490116,
+    "BarcodeDetector": 46.5,
+    "QRotto": 365.30000000074506,
+    "paulmillr-qr": 3.800000000745058,
+    "paulmillr-qr max effort": 3.7999999970197678
+   }
+  },
+  {
+   "kind": "No quiet zone",
+   "level": 10,
+   "w": 600,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 0,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.100000001490116,
+    "ZXing": 23.800000000745058,
+    "BarcodeDetector": 46.599999997764826,
+    "QRotto": 1684.4000000022352,
+    "paulmillr-qr": 4.199999999254942,
+    "paulmillr-qr max effort": 4.100000001490116
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 1,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 45.399999998509884,
+    "ZXing": 45.30000000074506,
+    "BarcodeDetector": 47.100000001490116,
+    "QRotto": 1491.5,
+    "paulmillr-qr": 3.699999999254942,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 2,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 41.899999998509884,
+    "ZXing": 38.30000000074506,
+    "BarcodeDetector": 47,
+    "QRotto": 1564.6000000014901,
+    "paulmillr-qr": 3.2999999970197678,
+    "paulmillr-qr max effort": 3.300000000745058
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 3,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 46.69999999925494,
+    "ZXing": 44.19999999925494,
+    "BarcodeDetector": 47.400000002235174,
+    "QRotto": 1569,
+    "paulmillr-qr": 3.199999999254942,
+    "paulmillr-qr max effort": 3
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 4,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 43.69999999925494,
+    "ZXing": 30.700000002980232,
+    "BarcodeDetector": 45.69999999925494,
+    "QRotto": 1603.300000000745,
+    "paulmillr-qr": 3.199999999254942,
+    "paulmillr-qr max effort": 3.399999998509884
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 5,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 0.5,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 45.69999999925494,
+    "ZXing": 43.69999999925494,
+    "BarcodeDetector": 47.80000000074506,
+    "QRotto": 1647.5,
+    "paulmillr-qr": 3.300000000745058,
+    "paulmillr-qr max effort": 3.100000001490116
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 6,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 0.5,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 43,
+    "ZXing": 43.19999999925494,
+    "BarcodeDetector": 44.80000000074506,
+    "QRotto": 1521.699999999255,
+    "paulmillr-qr": 3.399999998509884,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 7,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0.5,
+    "QRotto": 0.5,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 0.5
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 44,
+    "ZXing": 43.100000001490116,
+    "BarcodeDetector": 49.599999997764826,
+    "QRotto": 1517.4000000022352,
+    "paulmillr-qr": 3.399999998509884,
+    "paulmillr-qr max effort": 3.100000001490116
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 8,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0.5,
+    "QRotto": 0.5,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 0.5
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 43.899999998509884,
+    "ZXing": 34.400000002235174,
+    "BarcodeDetector": 55.399999998509884,
+    "QRotto": 1513.3999999985099,
+    "paulmillr-qr": 3.100000001490116,
+    "paulmillr-qr max effort": 3
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 9,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0.5,
+    "QRotto": 0.5,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 0.5
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 45.099999997764826,
+    "ZXing": 48.70000000298023,
+    "BarcodeDetector": 50.599999997764826,
+    "QRotto": 1644.5,
+    "paulmillr-qr": 3.199999999254942,
+    "paulmillr-qr max effort": 2.900000002235174
+   }
+  },
+  {
+   "kind": "Two codes close together",
+   "level": 10,
+   "w": 900,
+   "h": 460,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0.5,
+    "QRotto": 0.5,
+    "paulmillr-qr": 0.5,
+    "paulmillr-qr max effort": 0.5,
+    "QRotto + BarcodeDetector": 0.5
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 42.30000000074506,
+    "ZXing": 45,
+    "BarcodeDetector": 49.5,
+    "QRotto": 1488.800000000745,
+    "paulmillr-qr": 3,
+    "paulmillr-qr max effort": 3.100000001490116
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 1,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 35.400000002235174,
+    "ZXing": 42.899999998509884,
+    "BarcodeDetector": 52.5,
+    "QRotto": 1361.800000000745,
+    "paulmillr-qr": 3.5,
+    "paulmillr-qr max effort": 3.199999999254942
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 2,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.69999999925494,
+    "ZXing": 25.300000000745058,
+    "BarcodeDetector": 53.69999999925494,
+    "QRotto": 1287.8999999985099,
+    "paulmillr-qr": 3.5,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 3,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 35.899999998509884,
+    "ZXing": 32.20000000298023,
+    "BarcodeDetector": 52.19999999925494,
+    "QRotto": 1295.0999999977648,
+    "paulmillr-qr": 5.100000001490116,
+    "paulmillr-qr max effort": 3.5
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 4,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 36.099999997764826,
+    "ZXing": 33.30000000074506,
+    "BarcodeDetector": 54.69999999925494,
+    "QRotto": 1310.9000000022352,
+    "paulmillr-qr": 4.199999999254942,
+    "paulmillr-qr max effort": 3.699999999254942
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 5,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.70000000298023,
+    "ZXing": 34.899999998509884,
+    "BarcodeDetector": 49.69999999925494,
+    "QRotto": 1290.300000000745,
+    "paulmillr-qr": 5.100000001490116,
+    "paulmillr-qr max effort": 4.899999998509884
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 6,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 1,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.900000002235174,
+    "ZXing": 25.699999999254942,
+    "BarcodeDetector": 51.69999999925494,
+    "QRotto": 1293.5,
+    "paulmillr-qr": 6.800000000745058,
+    "paulmillr-qr max effort": 6.5
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 7,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 1,
+    "ZXing": 0,
+    "BarcodeDetector": 1,
+    "QRotto": 1,
+    "paulmillr-qr": 1,
+    "paulmillr-qr max effort": 1,
+    "QRotto + BarcodeDetector": 1
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 34.100000001490116,
+    "ZXing": 38.5,
+    "BarcodeDetector": 53.79999999701977,
+    "QRotto": 1380.699999999255,
+    "paulmillr-qr": 4.900000002235174,
+    "paulmillr-qr max effort": 4.699999999254942
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 8,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 46.899999998509884,
+    "ZXing": 46.80000000074506,
+    "BarcodeDetector": 53.80000000074506,
+    "QRotto": 1879.199999999255,
+    "paulmillr-qr": 4.699999999254942,
+    "paulmillr-qr max effort": 4.5
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 9,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 47.600000001490116,
+    "ZXing": 48,
+    "BarcodeDetector": 53.29999999701977,
+    "QRotto": 1876.2000000029802,
+    "paulmillr-qr": 4.599999997764826,
+    "paulmillr-qr max effort": 4.600000001490116
+   }
+  },
+  {
+   "kind": "Real phone photo",
+   "level": 10,
+   "w": 800,
+   "h": 600,
+   "score": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "wrong": {
+    "jsQR": 0,
+    "ZXing": 0,
+    "BarcodeDetector": 0,
+    "QRotto": 0,
+    "paulmillr-qr": 0,
+    "paulmillr-qr max effort": 0,
+    "QRotto + BarcodeDetector": 0
+   },
+   "ms": {
+    "jsQR": 43.100000001490116,
+    "ZXing": 36.399999998509884,
+    "BarcodeDetector": 56.600000001490116,
+    "QRotto": 1760.8999999985099,
+    "paulmillr-qr": 4.700000002980232,
+    "paulmillr-qr max effort": 4.599999997764826
+   }
+  }
+ ]
+}
