@@ -7,6 +7,8 @@ it and check the numbers.
 
 Full write up with charts and example pictures: https://qrotto.com/blog/qr-decoder-test
 
+Try it on your own QR code, no install needed: https://qrotto.com/qr-reader-test runs a picture through the same eight readers in your browser.
+
 ## Results (29 December 2026)
 
 | Decoder | Read (of 200) | Wrong text | Mean time per picture |
